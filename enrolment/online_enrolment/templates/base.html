@@ -1,0 +1,129 @@
+<style>
+  .category {
+    margin-bottom: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  .category h2 {
+    border-bottom: 2px solid #007BFF;
+    padding-bottom: 0.5rem;
+    color: #004085;
+    font-weight: 700;
+  }
+
+  ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-top: 1rem;
+  }
+
+  li {
+    background-color: #f9f9f9;
+    margin-bottom: 0.8rem;
+    padding: 0.8rem 1rem;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  }
+
+  strong {
+    color: #212529;
+    font-size: 1.1rem;
+  }
+
+  .details {
+    font-size: 0.9rem;
+    color: #495057;
+    margin-top: 0.2rem;
+    line-height: 1.3;
+  }
+
+  .empty-message {
+    font-style: italic;
+    color: #6c757d;
+  }
+</style>
+
+<section class="category">
+  <h2>Advisers</h2>
+  <ul>
+    {% for adviser in advisers %}
+      <li>
+        <strong>{{ adviser.first_name }} {{ adviser.middle_name }} {{ adviser.last_name }}</strong>
+        <div class="details">
+          Age: {{ adviser.age }}<br>
+          Contact: {{ adviser.contacts }}
+        </div>
+      </li>
+    {% empty %}
+      <li class="empty-message">No advisers found.</li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="category">
+  <h2>Fathers</h2>
+  <ul>
+    {% for father in fathers %}
+      <li>
+        <strong>{{ father.first_name }} {{ father.middle_name }} {{ father.last_name }}</strong>
+        <div class="details">
+          Age: {{ father.age }}<br>
+          Contact: {{ father.contacts }}
+        </div>
+      </li>
+    {% empty %}
+      <li class="empty-message">No fathers found.</li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="category">
+  <h2>Guardians</h2>
+  <ul>
+    {% for guardian in guardians %}
+      <li>
+        <strong>{{ guardian.first_name }} {{ guardian.middle_name }} {{ guardian.last_name }}</strong>
+        <div class="details">
+          Age: {{ guardian.age }}<br>
+          Contact: {{ guardian.contacts }}
+        </div>
+      </li>
+    {% empty %}
+      <li class="empty-message">No guardians found.</li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="category">
+  <h2>Mothers</h2>
+  <ul>
+    {% for mother in mothers %}
+      <li>
+        <strong>{{ mother.first_name }} {{ mother.middle_name }} {{ mother.last_name }}</strong>
+        <div class="details">
+          Age: {{ mother.age }}<br>
+          Contact: {{ mother.contacts }}
+        </div>
+      </li>
+    {% empty %}
+      <li class="empty-message">No mothers found.</li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="category">
+  <h2>Substitute Teachers</h2>
+  <ul>
+    {% for sub_teacher in sub_teachers %}
+      <li>
+        <strong>{{ sub_teacher.first_name }} {{ sub_teacher.middle_name }} {{ sub_teacher.last_name }}</strong>
+        <div class="details">
+          Age: {{ sub_teacher.age }}<br>
+          Contact: {{ sub_teacher.contacts }}
+        </div>
+      </li>
+    {% empty %}
+      <li class="empty-message">No substitute teachers found.</li>
+    {% endfor %}
+  </ul>
+</section>

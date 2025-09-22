@@ -1,0 +1,11 @@
+<ul>
+    {% for adviser in advisers %}
+        <li>
+            <strong>{{ adviser.first_name }} {{ adviser.middle_name }} {{ adviser.last_name }}</strong><br>
+            Age: {{ adviser.age }}<br>
+            Contact: {{ adviser.contacts }}
+        </li>
+    {% empty %}
+        <li>No advisers found.</li>
+    {% endfor %}
+</ul>

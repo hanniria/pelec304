@@ -1,0 +1,11 @@
+<ul>
+    {% for sub_teacher in sub_teachers %}
+        <li>
+            <strong>{{ sub_teacher.first_name }} {{ sub_teacher.middle_name }} {{ sub_teacher.last_name }}</strong><br>
+            Age: {{ sub_teacher.age }}<br>
+            Contact: {{ sub_teacher.contacts }}
+        </li>
+    {% empty %}
+        <li>No substitute teachers found.</li>
+    {% endfor %}
+</ul>

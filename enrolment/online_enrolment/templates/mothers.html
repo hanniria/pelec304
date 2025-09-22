@@ -1,0 +1,11 @@
+<ul>
+    {% for mother in mothers %}
+        <li>
+            <strong>{{ mother.first_name }} {{ mother.middle_name }} {{ mother.last_name }}</strong><br>
+            Age: {{ mother.age }}<br>
+            Contact: {{ mother.contacts }}
+        </li>
+    {% empty %}
+        <li>No mothers found.</li>
+    {% endfor %}
+</ul>

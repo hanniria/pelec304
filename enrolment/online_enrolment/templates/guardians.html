@@ -1,0 +1,11 @@
+<ul>
+    {% for guardian in guardians %}
+        <li>
+            <strong>{{ guardian.first_name }} {{ guardian.middle_name }} {{ guardian.last_name }}</strong><br>
+            Age: {{ guardian.age }}<br>
+            Contact: {{ guardian.contacts }}
+        </li>
+    {% empty %}
+        <li>No guardians found.</li>
+    {% endfor %}
+</ul>
